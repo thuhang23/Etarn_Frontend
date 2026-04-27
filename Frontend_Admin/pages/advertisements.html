@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advertisement Management</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="etarn-dashboard etarn-ads-page">
+  <div class="etarn-shell">
+    <aside class="etarn-sidebar">
+      <a class="etarn-brand" href="dashboard.html">
+        <img src="../assets/images/etarn-logo.png" alt="Etarn logo">
+        <span>Etarn</span>
+      </a>
+
+      <nav class="etarn-nav" aria-label="Admin navigation">
+        <a class="etarn-nav-link" href="dashboard.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg></span>
+          Dashboard
+        </a>
+        <a class="etarn-nav-link active" href="advertisements.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 15h3l8 4V5L8 9H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2Z"/><path d="M8 15v5"/><path d="M18 9.5a3 3 0 0 1 0 5"/></svg></span>
+          Advertisement
+        </a>
+        <a class="etarn-nav-link" href="users.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 19c0-2.2-1.8-4-4-4H8c-2.2 0-4 1.8-4 4"/><circle cx="10" cy="8" r="3"/><path d="M20 19c0-1.8-1.2-3.3-2.8-3.8"/><path d="M15.8 5.2a3 3 0 0 1 0 5.6"/></svg></span>
+          User
+        </a>
+        <a class="etarn-nav-link" href="tablets.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2"/></svg></span>
+          Tablet
+        </a>
+        <a class="etarn-nav-link" href="administration.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-3 7-10V6l-7-3-7 3v6c0 7 7 10 7 10Z"/></svg></span>
+          Administration
+        </a>
+        <a class="etarn-nav-link" href="settings.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 17h16"/><path d="M7 4v6"/><path d="M17 14v6"/></svg></span>
+          Settings
+        </a>
+      </nav>
+
+      <div class="etarn-admin-card">
+        <div>Tim Nguyen Admin</div>
+        <span>tim.nguyen.thatera@gmail.com</span>
+      </div>
+    </aside>
+
+    <main class="etarn-main">
+      <header class="etarn-topbar">
+        <div class="etarn-admin-chip">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 4v16"/></svg>
+          <span>Admin</span>
+          <span class="breadcrumb-divider">/</span>
+          <span class="breadcrumb-current">Advertisements</span>
+        </div>
+        <button class="etarn-logout" type="button" data-logout>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/><path d="M13 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/></svg>
+          Logout
+        </button>
+      </header>
+
+      <section class="etarn-content">
+        <div class="ads-titlebar">
+          <h1 class="etarn-heading">Advertisement Management</h1>
+          <button class="create-ad-button" type="button" data-open-modal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+            Create Ad
+          </button>
+        </div>
+
+        <div class="ads-rule"></div>
+
+        <section class="ads-table-shell">
+          <div class="etarn-table-wrap">
+            <table class="ads-table">
+              <thead>
+                <tr>
+                  <th>Advertisement Name</th>
+                  <th>Type</th>
+                  <th>Targeting</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Etarn-Sample</td>
+                  <td><span class="type-badge filler">Filler</span></td>
+                  <td></td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>Sun_circle.mp4</td>
+                  <td><span class="type-badge filler">Filler</span></td>
+                  <td></td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>Earth</td>
+                  <td><span class="type-badge targeted">Targeted</span></td>
+                  <td>Age: All<br>Gender: Male</td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>Itachi_naruto</td>
+                  <td><span class="type-badge targeted">Targeted</span></td>
+                  <td>Age: 20-29<br>Gender: Male</td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>Naruto_PastLives_Edited</td>
+                  <td><span class="type-badge filler">Filler</span></td>
+                  <td></td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>JapanTrip</td>
+                  <td><span class="type-badge targeted">Targeted</span></td>
+                  <td>Age: 20-29, 40-49, 18-19<br>Gender: Male</td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>JapanMcdonal</td>
+                  <td><span class="type-badge targeted">Targeted</span></td>
+                  <td>Age: 20-29<br>Gender: Male</td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>Filler video 3</td>
+                  <td><span class="type-badge filler">Filler</span></td>
+                  <td></td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>Target video 4</td>
+                  <td><span class="type-badge targeted">Targeted</span></td>
+                  <td>Age: 18-19, 20-29, 30-39, 50-59, 40-49<br>Gender: Male, Female</td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+                <tr>
+                  <td>Filler video 2</td>
+                  <td><span class="type-badge filler">Filler</span></td>
+                  <td></td>
+                  <td><label class="ad-toggle"><input type="checkbox" checked><span></span></label><span class="status-text">Active</span></td>
+                  <td class="ad-actions"><button data-view-ad title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button><button data-edit-ad title="Edit"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <footer class="ads-footer">
+          <span>10 row(s) total.</span>
+          <div class="pagination">
+            <span>Rows per page</span>
+            <button class="rows-button" type="button">10 <span aria-hidden="true">⌄</span></button>
+            <span>Page 1 of 2</span>
+            <button type="button" disabled>«</button>
+            <button type="button" disabled>‹</button>
+            <button type="button">›</button>
+            <button type="button">»</button>
+          </div>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" data-modal data-create-modal>
+    <div class="create-ad-modal">
+      <div class="create-modal-header">
+        <div>
+          <h2>Create Advertisement</h2>
+          <p>Upload a video advertisement and configure targeting options.</p>
+        </div>
+        <button class="create-close" data-close-modal type="button" aria-label="Close">×</button>
+      </div>
+
+      <form class="create-ad-form">
+        <div class="create-field">
+          <label for="ad-name">Ad Name <span>*</span></label>
+          <input id="ad-name" class="create-input" type="text" placeholder="Enter advertisement name" required>
+        </div>
+
+        <fieldset class="create-field create-choice-group">
+          <legend>Ad Type <span>*</span></legend>
+          <label class="create-radio">
+            <input type="radio" name="ad-type" value="filler" checked data-ad-type>
+            <span></span>
+            Filler Ad (shown to all users)
+          </label>
+          <label class="create-radio">
+            <input type="radio" name="ad-type" value="targeted" data-ad-type>
+            <span></span>
+            Targeted Ad (shown to specific demographics)
+          </label>
+        </fieldset>
+
+        <div class="targeting-options" data-targeting-options>
+          <fieldset class="create-field">
+            <legend>Gender Targeting <span>*</span></legend>
+            <div class="checkbox-grid">
+              <label class="create-checkbox"><input type="checkbox"><span></span>Male</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>Female</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>Other</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>Prefer not to say</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="create-field">
+            <legend>Age Group Targeting <span>*</span></legend>
+            <div class="checkbox-grid">
+              <label class="create-checkbox"><input type="checkbox"><span></span>18-19</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>20-29</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>30-39</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>40-49</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>50-59</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>60-69</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>70+</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="create-field">
+          <label for="ad-video">Video File (MP4) <span>*</span></label>
+          <label class="file-picker" for="ad-video">
+            <span data-file-name>Click to choose file</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M20 16v4H4v-4"/></svg>
+          </label>
+          <input id="ad-video" data-video-input class="visually-hidden" type="file" accept="video/mp4" required>
+        </div>
+
+        <div class="video-requirements">
+          <strong>Video Requirements:</strong>
+          <ul>
+            <li>File format: MP4 only</li>
+            <li>Maximum file size: 200MB</li>
+            <li>Aspect ratio: 16:9</li>
+            <li>Resolution: 1920px × 1080px</li>
+            <li>Maximum duration: 30 seconds</li>
+          </ul>
+        </div>
+
+        <div class="create-modal-footer">
+          <button class="create-cancel" data-close-modal type="button">Cancel</button>
+          <button class="create-submit" type="submit">Create</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" data-modal data-edit-modal>
+    <div class="create-ad-modal">
+      <div class="create-modal-header">
+        <div>
+          <h2>Edit Advertisement</h2>
+          <p>Upload a video advertisement and configure targeting options.</p>
+        </div>
+        <button class="create-close" data-close-modal type="button" aria-label="Close">×</button>
+      </div>
+
+      <form class="create-ad-form">
+        <div class="create-field">
+          <label for="edit-ad-name">Ad Name <span>*</span></label>
+          <input id="edit-ad-name" class="create-input" data-edit-name type="text" value="Etarn-Sample" required>
+        </div>
+
+        <fieldset class="create-field create-choice-group">
+          <legend>Ad Type <span>*</span></legend>
+          <label class="create-radio">
+            <input type="radio" name="edit-ad-type" value="filler" checked data-edit-type>
+            <span></span>
+            Filler Ad (shown to all users)
+          </label>
+          <label class="create-radio">
+            <input type="radio" name="edit-ad-type" value="targeted" data-edit-type>
+            <span></span>
+            Targeted Ad (shown to specific demographics)
+          </label>
+        </fieldset>
+
+        <div class="targeting-options" data-edit-targeting>
+          <fieldset class="create-field">
+            <legend>Gender Targeting <span>*</span></legend>
+            <div class="checkbox-grid">
+              <label class="create-checkbox"><input type="checkbox" data-edit-gender="male"><span></span>Male</label>
+              <label class="create-checkbox"><input type="checkbox" data-edit-gender="female"><span></span>Female</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>Other</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>Prefer not to say</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="create-field">
+            <legend>Age Group Targeting <span>*</span></legend>
+            <div class="checkbox-grid">
+              <label class="create-checkbox"><input type="checkbox" data-edit-age="18-19"><span></span>18-19</label>
+              <label class="create-checkbox"><input type="checkbox" data-edit-age="20-29"><span></span>20-29</label>
+              <label class="create-checkbox"><input type="checkbox" data-edit-age="30-39"><span></span>30-39</label>
+              <label class="create-checkbox"><input type="checkbox" data-edit-age="40-49"><span></span>40-49</label>
+              <label class="create-checkbox"><input type="checkbox" data-edit-age="50-59"><span></span>50-59</label>
+              <label class="create-checkbox"><input type="checkbox" data-edit-age="60-69"><span></span>60-69</label>
+              <label class="create-checkbox"><input type="checkbox"><span></span>70+</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="create-field">
+          <label>Video File (MP4) <span>*</span></label>
+          <div class="current-video">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10v10H4z"/><path d="M14 10l5-3v10l-5-3z"/></svg>
+            <span data-edit-video>サンプル動画.mp4 (64.20 MB)</span>
+          </div>
+        </div>
+
+        <div class="video-requirements">
+          <strong>Video Requirements:</strong>
+          <ul>
+            <li>File format: MP4 only</li>
+            <li>Maximum file size: 200MB</li>
+            <li>Aspect ratio: 16:9</li>
+            <li>Resolution: 1920px × 1080px</li>
+            <li>Maximum duration: 30 seconds</li>
+          </ul>
+        </div>
+
+        <div class="create-modal-footer">
+          <button class="create-cancel" data-close-modal type="button">Cancel</button>
+          <button class="create-submit" type="submit">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" data-modal data-view-modal>
+    <div class="details-modal">
+      <div class="details-header">
+        <h2>Advertisement Details</h2>
+        <button class="create-close" data-close-modal type="button" aria-label="Close">×</button>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-item">
+          <span>Ad Name</span>
+          <strong data-view-name>Etarn-Sample</strong>
+        </div>
+        <div class="detail-item">
+          <span>Type</span>
+          <strong data-view-type>Filler</strong>
+        </div>
+        <div class="detail-item">
+          <span>File Size</span>
+          <strong data-view-size>64.20 MB</strong>
+        </div>
+        <div class="detail-item">
+          <span>Status</span>
+          <strong><span class="etarn-status">Active</span></strong>
+        </div>
+      </div>
+
+      <div class="detail-stack">
+        <div class="detail-item">
+          <span>Gender Targeting:</span>
+          <strong data-view-gender>All</strong>
+        </div>
+        <div class="detail-item">
+          <span>Age Group Targeting:</span>
+          <strong data-view-age>All</strong>
+        </div>
+        <div class="detail-item">
+          <span>Created At:</span>
+          <strong>March 27, 2026 5:50:50 AM</strong>
+        </div>
+      </div>
+
+      <div class="video-preview" aria-label="Advertisement video preview">
+        <div class="preview-logo"><img src="../assets/images/etarn-logo.png" alt="">Etarn</div>
+        <div class="preview-caption">We are advancing a project to install smart toilets to improve<br>sanitation in India.</div>
+      </div>
+
+      <div class="details-footer">
+        <button class="create-ad-button" data-close-modal type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" data-modal data-delete-modal>
+    <div class="delete-modal">
+      <button class="delete-close" data-close-modal type="button" aria-label="Close">×</button>
+      <h2>Are you sure?</h2>
+      <p data-delete-message>This will permanently delete the advertisement "<span data-delete-name>Etarn-Sample</span>".<br>This action cannot be undone.</p>
+      <div class="delete-actions">
+        <button class="delete-cancel" data-close-modal type="button">Cancel</button>
+        <button class="delete-confirm" data-confirm-delete type="button">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

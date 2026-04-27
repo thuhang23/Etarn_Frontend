@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etarn Tablet Login</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <section class="login-card" aria-labelledby="login-title">
+      <img class="brand-logo" src="../assets/images/etarn-logo.png" alt="Etarn logo">
+
+      <h1 id="login-title">Etarn Login</h1>
+      <p>Enter your tablet credentials to access the platform</p>
+
+      <form id="loginForm" class="login-form">
+        <label for="tabletId">Tablet ID <strong>*</strong></label>
+        <input id="tabletId" name="tabletId" type="text" placeholder="Tablet ID" autocomplete="username" required>
+
+        <label for="password">Password <strong>*</strong></label>
+        <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password" required>
+
+        <button type="submit" class="primary-button">Sign In</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etarn - Survey Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="earn-body survey-body">
+    <div class="app-shell">
+      <header class="site-header" aria-label="Primary">
+        <a class="brand" href="earn.html" aria-label="Etarn home">
+          <img class="brand__mark" src="assets/images/etarn-logo.png" alt="Etarn" />
+        </a>
+
+        <button class="icon-button icon-button--profile" type="button" aria-label="Open profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 21a8 8 0 0 0-16 0" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </button>
+      </header>
+
+      <main class="survey-main survey-main--center">
+        <section class="survey-hero" aria-labelledby="survey-title">
+          <h1 id="survey-title">Survey Center</h1>
+          <p>Complete surveys to earn points</p>
+          <span class="balance-pill">Current Balance: <strong>193 points</strong></span>
+        </section>
+
+        <section class="today-survey" aria-labelledby="today-title">
+          <h2 id="today-title">Today's Survey</h2>
+
+          <article class="daily-survey-card">
+            <h3>Daily Toilet Survey</h3>
+            <span class="reward-pill">Earn <strong>10</strong> points</span>
+            <p>Help us understand your daily toilet habits to improve our research</p>
+            <small>3 questions</small>
+            <a class="start-survey-button" href="survey-form.html">Start Survey</a>
+          </article>
+
+          <a class="overview-button" href="overview.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m3 10 9-7 9 7" />
+              <path d="M5 10v10h14V10" />
+              <path d="M9 20v-6h6v6" />
+            </svg>
+            <span>Overview</span>
+          </a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <nav class="footer-links" aria-label="Social links">
+          <a href="#">Telegram</a>
+          <a href="#">X (Twitter)</a>
+          <a href="#">Website</a>
+        </nav>
+        <nav class="footer-links footer-links--legal" aria-label="Legal links">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+        </nav>
+        <p>&copy; 2025 Etarn. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

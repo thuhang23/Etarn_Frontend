@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Management</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="etarn-dashboard etarn-users-page">
+  <div class="etarn-shell">
+    <aside class="etarn-sidebar">
+      <a class="etarn-brand" href="dashboard.html">
+        <img src="../assets/images/etarn-logo.png" alt="Etarn logo">
+        <span>Etarn</span>
+      </a>
+
+      <nav class="etarn-nav" aria-label="Admin navigation">
+        <a class="etarn-nav-link" href="dashboard.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg></span>
+          Dashboard
+        </a>
+        <a class="etarn-nav-link" href="advertisements.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 15h3l8 4V5L8 9H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2Z"/><path d="M8 15v5"/><path d="M18 9.5a3 3 0 0 1 0 5"/></svg></span>
+          Advertisement
+        </a>
+        <a class="etarn-nav-link active" href="users.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 19c0-2.2-1.8-4-4-4H8c-2.2 0-4 1.8-4 4"/><circle cx="10" cy="8" r="3"/><path d="M20 19c0-1.8-1.2-3.3-2.8-3.8"/><path d="M15.8 5.2a3 3 0 0 1 0 5.6"/></svg></span>
+          User
+        </a>
+        <a class="etarn-nav-link" href="tablets.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2"/></svg></span>
+          Tablet
+        </a>
+        <a class="etarn-nav-link" href="administration.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-3 7-10V6l-7-3-7 3v6c0 7 7 10 7 10Z"/></svg></span>
+          Administration
+        </a>
+        <a class="etarn-nav-link" href="settings.html">
+          <span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 17h16"/><path d="M7 4v6"/><path d="M17 14v6"/></svg></span>
+          Settings
+        </a>
+      </nav>
+
+      <div class="etarn-admin-card">
+        <div>Tim Nguyen Admin</div>
+        <span>tim.nguyen.thatera@gmail.com</span>
+      </div>
+    </aside>
+
+    <main class="etarn-main">
+      <header class="etarn-topbar">
+        <div class="etarn-admin-chip">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 4v16"/></svg>
+          <span>Admin</span>
+          <span class="breadcrumb-divider">/</span>
+          <span class="breadcrumb-current">Users</span>
+        </div>
+        <button class="etarn-logout" type="button" data-logout>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/><path d="M13 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/></svg>
+          Logout
+        </button>
+      </header>
+
+      <section class="etarn-content">
+        <div class="ads-titlebar">
+          <h1 class="etarn-heading">User Management</h1>
+          <button class="create-ad-button export-csv-button" type="button" data-export-csv>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h5v5"/><path d="M10 14 19 5"/><path d="M19 13v6H5V5h6"/></svg>
+            Export CSV
+          </button>
+        </div>
+
+        <div class="ads-rule"></div>
+
+        <section class="users-table-shell">
+          <div class="etarn-table-wrap">
+            <table class="users-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Nationality</th>
+                  <th>Region</th>
+                  <th>Registration Date</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-user-gender="Female" data-user-age="20-29" data-user-toilet="Yes" data-user-cleaning="Toilet paper">
+                  <td>Elina77</td><td>Elina@mitsui.com</td><td>Vietnam</td><td>Đà Nẵng</td><td>Mar 01, 2026 6:50:30 PM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="Male" data-user-age="30-39" data-user-toilet="Yes" data-user-cleaning="Toilet paper">
+                  <td>Oliver Dinh</td><td>D.Dean@ncc.asia</td><td>Vietnam</td><td>Đà Nẵng</td><td>Feb 06, 2026 11:39:16 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="Male" data-user-age="20-29" data-user-toilet="Yes" data-user-cleaning="Water">
+                  <td>Nguyễn</td><td>ngocvankdt@gmail.com</td><td>Vietnam</td><td>Hà Nội</td><td>Jan 07, 2026 4:04:41 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="Male" data-user-age="20-29" data-user-toilet="Yes" data-user-cleaning="Toilet paper">
+                  <td>Brian</td><td>luke.tran.thatera+9@gmail.com</td><td>India</td><td>Delhi</td><td>Jan 06, 2026 8:25:07 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="Female" data-user-age="30-39" data-user-toilet="Yes" data-user-cleaning="Water">
+                  <td>Katie</td><td>mason.pham.thatera+5@gmail.com</td><td>India</td><td>-</td><td>Dec 30, 2025 7:50:52 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="Male" data-user-age="40-49" data-user-toilet="Yes" data-user-cleaning="Toilet paper">
+                  <td>Mason</td><td>mason.pham.thatera+4@gmail.com</td><td>India</td><td>Delhi</td><td>Dec 30, 2025 7:48:13 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="-" data-user-age="-" data-user-toilet="-" data-user-cleaning="-">
+<td>-</td><td>mason.pham.thatera+3@gmail.com</td><td>India</td><td>Delhi</td><td>Dec 30, 2025 3:00:47 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="-" data-user-age="-" data-user-toilet="-" data-user-cleaning="-">
+<td>-</td><td>test@test1.com</td><td>India</td><td>-</td><td>Dec 29, 2025 7:10:20 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="-" data-user-age="-" data-user-toilet="-" data-user-cleaning="-">
+<td>-</td><td>mason.pham.thatera+2@gmail.com</td><td>India</td><td>-</td><td>Dec 26, 2025 2:27:18 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+                <tr data-user-gender="-" data-user-age="-" data-user-toilet="-" data-user-cleaning="-">
+<td>-</td><td>test@test.com</td><td>India</td><td>-</td><td>Dec 25, 2025 10:09:49 AM</td>
+                  <td class="user-actions"><button data-view-user title="View"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <footer class="ads-footer users-footer">
+          <span>52 row(s) total.</span>
+          <div class="pagination">
+            <span>Rows per page</span>
+            <button class="rows-button" type="button">10 <span aria-hidden="true">⌄</span></button>
+            <span>Page 1 of 6</span>
+            <button type="button" disabled>«</button>
+            <button type="button" disabled>‹</button>
+            <button type="button">›</button>
+            <button type="button">»</button>
+          </div>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" data-modal data-user-modal>
+    <div class="user-details-modal">
+      <div class="details-header">
+        <h2>User Details</h2>
+        <button class="create-close" data-close-modal type="button" aria-label="Close">×</button>
+      </div>
+
+      <div class="user-details-grid">
+        <div class="detail-item"><span>Username</span><strong data-user-name>-</strong></div>
+        <div class="detail-item"><span>Email</span><strong data-user-email-detail>nooth2037@gmail.com</strong></div>
+        <div class="detail-item"><span>Gender</span><strong data-user-gender-detail>Female</strong></div>
+        <div class="detail-item"><span>Age Group</span><strong data-user-age-detail>20-29</strong></div>
+        <div class="detail-item"><span>Nationality</span><strong data-user-nationality>Vietnam</strong></div>
+        <div class="detail-item"><span>Region</span><strong data-user-region>Da Nang</strong></div>
+        <div class="detail-item"><span>Has toilet</span><strong data-user-toilet>Yes</strong></div>
+        <div class="detail-item"><span>Cleaning Method</span><strong data-user-cleaning>Toilet paper</strong></div>
+        <div class="detail-item"><span>Registration Date</span><strong data-user-date>Mar 25, 2026 1:44:23 PM</strong></div>
+      </div>
+
+      <div class="details-footer user-details-footer">
+        <button class="create-ad-button" data-close-modal type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <img class="login-logo" src="../assets/images/etarn-logo.png" alt="Admin logo">
+    <h1 class="login-title">Admin Login</h1>
+    <p class="login-subtitle">Enter your credentials to access the platform</p>
+
+    <form class="form-grid" data-login-form>
+      <div class="field">
+        <label for="email">Email <span class="required">*</span></label>
+        <input class="input" id="email" type="email" placeholder="your@email.com" required>
+      </div>
+
+      <div class="field">
+        <label for="password">Password <span class="required">*</span></label>
+        <input class="input" id="password" type="password" placeholder="........" required>
+      </div>
+
+      <button class="btn btn-primary login-button" type="submit">Sign In</button>
+    </form>
+  </main>
+  <script src="../js/script.js"></script>
+</body>
+</html>

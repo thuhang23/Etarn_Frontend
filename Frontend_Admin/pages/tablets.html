@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tablet Management</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="etarn-dashboard etarn-tablets-page">
+  <div class="etarn-shell">
+    <aside class="etarn-sidebar">
+      <a class="etarn-brand" href="dashboard.html">
+        <img src="../assets/images/etarn-logo.png" alt="Etarn logo">
+        <span>Etarn</span>
+      </a>
+
+      <nav class="etarn-nav" aria-label="Admin navigation">
+        <a class="etarn-nav-link" href="dashboard.html"><span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg></span>Dashboard</a>
+        <a class="etarn-nav-link" href="advertisements.html"><span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 15h3l8 4V5L8 9H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2Z"/><path d="M8 15v5"/><path d="M18 9.5a3 3 0 0 1 0 5"/></svg></span>Advertisement</a>
+        <a class="etarn-nav-link" href="users.html"><span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 19c0-2.2-1.8-4-4-4H8c-2.2 0-4 1.8-4 4"/><circle cx="10" cy="8" r="3"/><path d="M20 19c0-1.8-1.2-3.3-2.8-3.8"/><path d="M15.8 5.2a3 3 0 0 1 0 5.6"/></svg></span>User</a>
+        <a class="etarn-nav-link active" href="tablets.html"><span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2"/></svg></span>Tablet</a>
+        <a class="etarn-nav-link" href="administration.html"><span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-3 7-10V6l-7-3-7 3v6c0 7 7 10 7 10Z"/></svg></span>Administration</a>
+        <a class="etarn-nav-link" href="settings.html"><span class="etarn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 17h16"/><path d="M7 4v6"/><path d="M17 14v6"/></svg></span>Settings</a>
+      </nav>
+
+      <div class="etarn-admin-card">
+        <div>Tim Nguyen Admin</div>
+        <span>tim.nguyen.thatera@gmail.com</span>
+      </div>
+    </aside>
+
+    <main class="etarn-main">
+      <header class="etarn-topbar">
+        <div class="etarn-admin-chip">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 4v16"/></svg>
+          <span>Admin</span>
+          <span class="breadcrumb-divider">/</span>
+          <span class="breadcrumb-current">Tablets</span>
+        </div>
+        <button class="etarn-logout" type="button" data-logout>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/><path d="M13 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/></svg>
+          Logout
+        </button>
+      </header>
+
+      <section class="etarn-content">
+        <div class="ads-titlebar">
+          <h1 class="etarn-heading">Tablet Management</h1>
+          <button class="create-ad-button create-tablet-button" type="button" data-open-modal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+            Create Tablet
+          </button>
+        </div>
+
+        <div class="ads-rule"></div>
+
+        <section class="tablets-table-shell">
+          <div class="etarn-table-wrap">
+            <table class="tablets-table">
+              <thead>
+                <tr>
+                  <th>Device ID</th>
+                  <th>Nationality</th>
+                  <th>Region</th>
+                  <th>Address</th>
+                  <th>Password</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>teat001</td><td>Japan</td><td>Okinawa Prefecture</td><td>ryukyu8-8-8</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>device_4</td><td>India</td><td>Delhi</td><td>test123-1</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>luke-tablet-1</td><td>Albania</td><td>Berat District</td><td>asd</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button data-tablet-logout title="Logout"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/><path d="M15 12H3"/><path d="M15 5h4v14h-4"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>device_van</td><td>India</td><td>Bihar</td><td>HH</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>mason_tablet</td><td>India</td><td>Bihar</td><td>123</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button data-tablet-logout title="Logout"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/><path d="M15 12H3"/><path d="M15 5h4v14h-4"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>tim_device</td><td>India</td><td>Andhra Pradesh</td><td>Andhra Pradesh 1</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button data-tablet-logout title="Logout"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/><path d="M15 12H3"/><path d="M15 5h4v14h-4"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>luke-tablet-0</td><td>India</td><td>Arunachal Pradesh</td><td>luke-tablet-0</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button data-tablet-logout title="Logout"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/><path d="M15 12H3"/><path d="M15 5h4v14h-4"/></svg></button><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>luke_tablet_2</td><td>India</td><td>Dadra and Nagar Haveli and Daman and Diu</td><td>123 asd</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>device_test</td><td>India</td><td>Delhi</td><td>yuki.hatanaka@cryptococo.dev</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+                <tr><td>luke_tablet</td><td>India</td><td>Andaman and Nicobar Islands</td><td>123 asd</td><td class="password-cell">•••••••• <button data-toggle-password title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></td><td class="tablet-actions"><button class="danger" data-delete title="Delete"><svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <footer class="ads-footer tablets-footer">
+          <span>13 row(s) total.</span>
+          <div class="pagination">
+            <span>Rows per page</span>
+            <button class="rows-button" type="button">10 <span aria-hidden="true">⌄</span></button>
+            <span>Page 1 of 2</span>
+            <button type="button" disabled>«</button>
+            <button type="button" disabled>‹</button>
+            <button type="button">›</button>
+            <button type="button">»</button>
+          </div>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" data-modal data-tablet-modal>
+    <div class="create-ad-modal tablet-create-modal">
+      <div class="create-modal-header">
+        <div>
+          <h2>Create Tablet</h2>
+          <p>Enter the details for the new tablet device.</p>
+        </div>
+        <button class="create-close" data-close-modal type="button" aria-label="Close">×</button>
+      </div>
+
+      <form class="create-ad-form">
+        <div class="create-field">
+          <label for="tablet-device-id">Device ID <span>*</span></label>
+          <input id="tablet-device-id" class="create-input" type="text" placeholder="Enter Device ID" required>
+        </div>
+
+        <div class="tablet-form-grid">
+          <div class="create-field">
+            <label for="tablet-country">Country <span>*</span></label>
+            <select id="tablet-country" class="create-select" data-country-select required>
+              <option>India</option>
+              <option>Japan</option>
+              <option>Albania</option>
+              <option>Vietnam</option>
+            </select>
+          </div>
+          <div class="create-field">
+            <label for="tablet-region">State/Province</label>
+            <select id="tablet-region" class="create-select" data-region-select required>
+              <option>Select region</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="create-field">
+          <label for="tablet-address">Address <span>*</span></label>
+          <input id="tablet-address" class="create-input" type="text" placeholder="Enter address" required>
+        </div>
+
+        <div class="create-field">
+          <label for="tablet-password">Password <span>*</span></label>
+          <input id="tablet-password" class="create-input" type="password" placeholder="Enter password" required>
+        </div>
+
+        <div class="create-modal-footer">
+          <button class="create-cancel" data-close-modal type="button">Cancel</button>
+          <button class="create-submit" type="submit">Create</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" data-modal data-delete-modal>
+    <div class="delete-modal">
+      <button class="delete-close" data-close-modal type="button" aria-label="Close">×</button>
+      <h2>Are you sure?</h2>
+      <p data-delete-message>This will permanently delete the tablet "<span data-delete-name>teat001</span>".<br>This action cannot be undone.</p>
+      <div class="delete-actions">
+        <button class="delete-cancel" data-close-modal type="button">Cancel</button>
+        <button class="delete-confirm" data-confirm-delete type="button">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

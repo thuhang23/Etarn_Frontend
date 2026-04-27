@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etarn Sync Advertisements</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="tablet-page sync-page">
+  <main class="tablet-shell focused-shell">
+    <header class="tablet-header">
+      <div>
+        <span class="eyebrow">Etarn Tablet</span>
+        <h1>Sync Advertisements</h1>
+      </div>
+      <nav class="tablet-actions" aria-label="Tablet navigation">
+        <a class="ghost-button" href="display.html">Dashboard</a>
+        <a class="ghost-button" href="qr-display.html">QR Display</a>
+      </nav>
+    </header>
+
+    <section class="sync-panel">
+      <svg class="sync-icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M50 17v14H36"></path>
+        <path d="M14 47V33h14"></path>
+        <path d="M46.5 26A16 16 0 0 0 19.4 18.8L14 24"></path>
+        <path d="M17.5 38A16 16 0 0 0 44.6 45.2L50 40"></path>
+      </svg>
+      <h2>Advertisement Library</h2>
+      <p>Download the latest restroom tablet advertisements and refresh display content.</p>
+
+      <button type="button" class="primary-button sync-button" id="syncAdsButton">Sync Advertisements</button>
+      <p class="sync-message" id="syncMessage" role="status"></p>
+
+      <div class="mock-list" aria-label="Mock advertisements">
+        <article>
+          <strong>Fresh Morning</strong>
+          <span>Active</span>
+        </article>
+        <article>
+          <strong>Clean Hands Reminder</strong>
+          <span>Active</span>
+        </article>
+        <article>
+          <strong>QR Rewards</strong>
+          <span>Ready</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

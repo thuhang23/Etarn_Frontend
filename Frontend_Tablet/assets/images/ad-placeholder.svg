@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Etarn advertisement graphic">
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0v80" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#grid)"/>
+  <circle cx="240" cy="180" r="96" fill="rgba(255,255,255,.18)"/>
+  <circle cx="1010" cy="540" r="148" fill="rgba(255,255,255,.14)"/>
+  <path d="M390 475c94-185 215-278 365-278 84 0 166 32 245 96" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M380 530h470" stroke="rgba(255,255,255,.72)" stroke-width="26" stroke-linecap="round"/>
+</svg>

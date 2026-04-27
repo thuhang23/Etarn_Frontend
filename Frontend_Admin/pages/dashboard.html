@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etarn Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="etarn-dashboard">
+  <div class="etarn-shell">
+    <aside class="etarn-sidebar">
+      <a class="etarn-brand" href="dashboard.html">
+        <img src="../assets/images/etarn-logo.png" alt="Etarn logo">
+        <span>Etarn</span>
+      </a>
+
+      <nav class="etarn-nav" aria-label="Admin navigation">
+        <a class="etarn-nav-link active" href="dashboard.html">
+          <span class="etarn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>
+          </span>
+          Dashboard
+        </a>
+        <a class="etarn-nav-link" href="advertisements.html">
+          <span class="etarn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 15h3l8 4V5L8 9H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2Z"/><path d="M8 15v5"/><path d="M18 9.5a3 3 0 0 1 0 5"/></svg>
+          </span>
+          Advertisement
+        </a>
+        <a class="etarn-nav-link" href="users.html">
+          <span class="etarn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M16 19c0-2.2-1.8-4-4-4H8c-2.2 0-4 1.8-4 4"/><circle cx="10" cy="8" r="3"/><path d="M20 19c0-1.8-1.2-3.3-2.8-3.8"/><path d="M15.8 5.2a3 3 0 0 1 0 5.6"/></svg>
+          </span>
+          User
+        </a>
+        <a class="etarn-nav-link" href="tablets.html">
+          <span class="etarn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2"/></svg>
+          </span>
+          Tablet
+        </a>
+        <a class="etarn-nav-link" href="administration.html">
+          <span class="etarn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 22s7-3 7-10V6l-7-3-7 3v6c0 7 7 10 7 10Z"/></svg>
+          </span>
+          Administration
+        </a>
+        <a class="etarn-nav-link" href="settings.html">
+          <span class="etarn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 17h16"/><path d="M7 4v6"/><path d="M17 14v6"/></svg>
+          </span>
+          Settings
+        </a>
+      </nav>
+
+      <div class="etarn-admin-card">
+        <div>Tim Nguyen Admin</div>
+        <span>tim.nguyen.thatera@gmail.com</span>
+      </div>
+    </aside>
+
+    <main class="etarn-main">
+      <header class="etarn-topbar">
+        <div class="etarn-admin-chip">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 4v16"/></svg>
+          <span>Admin</span>
+        </div>
+        <button class="etarn-logout" type="button" data-logout>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/><path d="M13 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/></svg>
+          Logout
+        </button>
+      </header>
+
+      <section class="etarn-content">
+        <h1 class="etarn-heading">Dashboard Overview</h1>
+
+        <div class="overview-grid">
+          <article class="overview-card">
+            <h2>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h12"/><path d="M15 3l4 4-4 4"/><path d="M17 17H5"/><path d="M9 13l-4 4 4 4"/></svg>
+              Points Exchange
+            </h2>
+            <dl class="metric-list">
+              <div><dt>Exchange Rate</dt><dd>1 Point = 0.05 ETAN</dd></div>
+              <div><dt>Minimum Exchange</dt><dd>10 points</dd></div>
+              <div><dt>Maximum Exchange</dt><dd>1000000000 points</dd></div>
+            </dl>
+          </article>
+
+          <article class="overview-card">
+            <h2>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M4 10h16"/></svg>
+              Campaign Period
+            </h2>
+            <dl class="metric-list">
+              <div><dt>Normal Points Per Play</dt><dd>10 points</dd></div>
+              <div><dt>Campaign Points Per Play</dt><dd>0 points</dd></div>
+              <div><dt>Start Date</dt><dd>Not Set</dd></div>
+              <div><dt>End Date</dt><dd>Not Set</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <section class="views-card">
+          <div class="views-header">
+            <h2>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+              Advertisement Views
+            </h2>
+            <p>Detailed view counts for all advertisements</p>
+          </div>
+
+          <div class="etarn-table-wrap">
+            <table class="etarn-table">
+              <thead>
+                <tr>
+                  <th>Advertisement Name</th>
+                  <th>Type</th>
+                  <th>Status</th>
+                  <th>Total Views</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Etarn-Sample</td><td>Filler</td><td><span class="etarn-status">Active</span></td><td>0</td></tr>
+                <tr><td>Sun_circle.mp4</td><td>Filler</td><td><span class="etarn-status">Active</span></td><td>0</td></tr>
+                <tr><td>Earth</td><td>Targeted</td><td><span class="etarn-status">Active</span></td><td>28</td></tr>
+                <tr><td>Itachi_naruto</td><td>Targeted</td><td><span class="etarn-status">Active</span></td><td>82</td></tr>
+                <tr><td>Naruto_PastLives_Edited</td><td>Filler</td><td><span class="etarn-status">Active</span></td><td>0</td></tr>
+                <tr><td>JapanTrip</td><td>Targeted</td><td><span class="etarn-status">Active</span></td><td>116</td></tr>
+                <tr><td>JapanMcdonal</td><td>Targeted</td><td><span class="etarn-status">Active</span></td><td>7</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <footer class="table-footer">
+            <span>12 row(s) total.</span>
+            <div class="pagination">
+              <span>Rows per page</span>
+              <button class="rows-button" type="button">10 <span aria-hidden="true">⌄</span></button>
+              <span>Page 1 of 2</span>
+              <button type="button" disabled>«</button>
+              <button type="button" disabled>‹</button>
+              <button type="button">›</button>
+              <button type="button">»</button>
+            </div>
+          </footer>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

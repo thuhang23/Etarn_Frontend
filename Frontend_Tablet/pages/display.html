@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etarn Tablet Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="dashboard-page">
+  <main class="dashboard-shell">
+    <header class="dashboard-header">
+      <div>
+        <h1>Tablet Dashboard</h1>
+        <p>Device ID: tim_device</p>
+      </div>
+      <div class="menu-wrap">
+        <button type="button" class="menu-button" id="menuButton" aria-label="Open tablet menu" aria-expanded="false">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+        <nav class="dashboard-menu" id="dashboardMenu" aria-label="Tablet menu">
+          <a href="qr-display.html">
+            <svg class="icon icon-qr" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 4h5v5H4zM15 4h5v5h-5zM4 15h5v5H4zM15 15h2v2h-2zM19 15h1v5h-5v-1M12 4v3M12 10v2M4 12h3M10 12h2M12 15v5M15 12h5"></path>
+            </svg>
+            Launch QR Display
+          </a>
+          <a href="login.html">
+            <svg class="icon icon-muted" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M10 17l5-5-5-5M15 12H3M21 4v16h-7"></path>
+            </svg>
+            Logout
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="ads-dashboard" aria-labelledby="ads-title">
+      <div class="panel-title">
+        <div class="panel-title-left">
+          <svg class="icon icon-accent icon-download" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v11M7 10l5 5 5-5M5 20h14"></path>
+          </svg>
+          <h2 id="ads-title">Advertisements</h2>
+        </div>
+        <button type="button" class="refresh-button" id="syncAdsButton" aria-label="Sync advertisements">
+          <svg class="icon icon-accent icon-refresh" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 6v5h-5M4 18v-5h5M18.3 9A7 7 0 0 0 6.7 6.1L4 8.6M5.7 15A7 7 0 0 0 17.3 17.9L20 15.4"></path>
+          </svg>
+        </button>
+      </div>
+
+      <label class="search-field" for="adSearch">
+        <svg class="icon icon-search" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M10.8 18a7.2 7.2 0 1 1 0-14.4 7.2 7.2 0 0 1 0 14.4zM16.2 16.2L21 21"></path>
+        </svg>
+        <input id="adSearch" type="search" placeholder="Search cached ads...">
+      </label>
+
+      <p class="sync-message dashboard-sync-message" id="syncMessage" role="status"></p>
+
+      <div class="ads-table" role="table" aria-label="Cached advertisements">
+        <div class="ads-row ads-head" role="row">
+          <div role="columnheader">Advertisement Name</div>
+          <div role="columnheader">File Size</div>
+          <div role="columnheader">Cached Date</div>
+          <div role="columnheader">Status</div>
+        </div>
+        <div id="adsTableBody" class="ads-table-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

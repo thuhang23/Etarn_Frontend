@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etarn - Survey Completed</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="earn-body survey-body survey-complete-body">
+    <div class="app-shell">
+      <header class="site-header" aria-label="Primary">
+        <a class="brand" href="earn.html" aria-label="Etarn home">
+          <img class="brand__mark" src="assets/images/etarn-logo.png" alt="Etarn" />
+        </a>
+
+        <button class="icon-button icon-button--profile" type="button" aria-label="Open profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 21a8 8 0 0 0-16 0" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </button>
+      </header>
+
+      <main class="survey-main survey-main--complete">
+        <section class="survey-hero" aria-labelledby="survey-title">
+          <h1 id="survey-title">Survey Center</h1>
+          <p>Complete surveys to earn points</p>
+          <span class="balance-pill">Current Balance: <strong>10 points</strong></span>
+        </section>
+
+        <section class="completion-card" aria-labelledby="complete-title">
+          <div class="completion-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M21 11.1V12a9 9 0 1 1-5.34-8.23" />
+              <path d="m9 11 3 3L22 4" />
+            </svg>
+          </div>
+          <h2 id="complete-title">Survey Completed!</h2>
+          <p>Thank you for completing the survey</p>
+
+          <div class="points-card">
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 21h8" />
+                <path d="M12 17v4" />
+                <path d="M7 4h10v3a5 5 0 0 1-10 0V4Z" />
+                <path d="M7 6H4a3 3 0 0 0 3 3" />
+                <path d="M17 6h3a3 3 0 0 1-3 3" />
+              </svg>
+              <span>Points Earned</span>
+            </h3>
+            <strong>+10</strong>
+            <p>Added to your balance</p>
+          </div>
+
+          <div class="summary-row">
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 2v4" />
+                <path d="M16 2v4" />
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M3 10h18" />
+              </svg>
+              Completed On
+            </span>
+            <strong>March 25, 2026</strong>
+          </div>
+
+          <div class="summary-row">
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 21h8" />
+                <path d="M12 17v4" />
+                <path d="M7 4h10v3a5 5 0 0 1-10 0V4Z" />
+                <path d="M7 6H4a3 3 0 0 0 3 3" />
+                <path d="M17 6h3a3 3 0 0 1-3 3" />
+              </svg>
+              New Balance
+            </span>
+            <strong>10 points</strong>
+          </div>
+
+          <a class="overview-button" href="overview.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m3 10 9-7 9 7" />
+              <path d="M5 10v10h14V10" />
+              <path d="M9 20v-6h6v6" />
+            </svg>
+            <span>Overview</span>
+          </a>
+        </section>
+
+        <aside class="great-job-card">
+          <h2>Great Job! 🎉</h2>
+          <p>Your responses help us improve our services.</p>
+          <p>Check back tomorrow for more surveys!</p>
+          <small>Next surveys will be available according to your timezone</small>
+        </aside>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

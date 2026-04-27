@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etarn - Token Exchange</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="earn-body exchange-body">
+    <div class="app-shell">
+      <div class="exchange-page-content">
+        <header class="site-header" aria-label="Primary">
+          <a class="brand" href="earn.html" aria-label="Etarn home">
+            <img class="brand__mark" src="assets/images/etarn-logo.png" alt="Etarn" />
+          </a>
+
+          <button class="icon-button icon-button--profile" type="button" aria-label="Open profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 21a8 8 0 0 0-16 0" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </button>
+        </header>
+
+        <main class="exchange-main">
+          <h1>Token Exchange</h1>
+
+          <section class="exchange-card" aria-label="Token exchange form">
+            <header class="wallet-status">
+              <div class="wallet-status__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M7 7h11l-4-4" />
+                  <path d="M17 17H6l4 4" />
+                  <path d="M18 7v4" />
+                  <path d="M6 13v4" />
+                </svg>
+              </div>
+              <div>
+                <h2 data-wallet-title>Wallet Not Connected</h2>
+                <p data-wallet-subtitle>Connect to start exchanging</p>
+              </div>
+              <button class="disconnect-button" type="button" hidden data-disconnect>Disconnect</button>
+            </header>
+
+            <div class="wallet-stats">
+              <article class="wallet-stat">
+                <span>Points</span>
+                <strong data-points-total>203</strong>
+              </article>
+              <article class="wallet-stat wallet-stat--connected" hidden>
+                <span>BNB</span>
+                <strong>0</strong>
+              </article>
+              <article class="wallet-stat wallet-stat--connected" hidden>
+                <span>ETAN</span>
+                <strong>0</strong>
+              </article>
+            </div>
+
+            <section class="exchange-form-section" aria-labelledby="exchange-points-title">
+              <h2 id="exchange-points-title">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 7h11l-4-4" />
+                  <path d="M17 17H6l4 4" />
+                  <path d="M18 7v4" />
+                  <path d="M6 13v4" />
+                </svg>
+                Exchange Points
+              </h2>
+
+              <form class="exchange-form" action="#" method="post">
+                <label for="exchange-amount">Amount to Exchange</label>
+                <div class="exchange-input-wrap">
+                  <input id="exchange-amount" name="amount" type="number" min="1" placeholder="Enter points (e.g. 100)" />
+                  <span>POINTS</span>
+                </div>
+
+                <div class="exchange-meta">
+                  <span>Available: <span data-available>203</span></span>
+                  <span>Rate: 1 Point = 0.05 ETAN</span>
+                </div>
+
+                <dl class="exchange-summary">
+                  <div>
+                    <dt>Post-exchange Balance:</dt>
+                    <dd data-post-balance>203 Points</dd>
+                  </div>
+                  <div>
+                    <dt>Estimated Gas:</dt>
+                    <dd>0.000005 BNB</dd>
+                  </div>
+                  <div>
+                    <dt>You will receive:</dt>
+                    <dd data-receive>0 ETAN</dd>
+                  </div>
+                </dl>
+
+                <button class="exchange-submit" type="button" data-connect-wallet>Connect Wallet</button>
+              </form>
+            </section>
+          </section>
+        </main>
+
+        <footer class="site-footer">
+          <nav class="footer-links" aria-label="Social links">
+            <a href="#">Telegram</a>
+            <a href="#">X (Twitter)</a>
+            <a href="#">Website</a>
+          </nav>
+          <nav class="footer-links footer-links--legal" aria-label="Legal links">
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+          </nav>
+          <p>&copy; 2025 Etarn. All rights reserved.</p>
+        </footer>
+      </div>
+
+      <div class="wallet-modal" hidden data-wallet-modal>
+        <div class="wallet-modal__backdrop" data-close-wallet></div>
+        <section class="wallet-sheet" aria-labelledby="wallet-title" role="dialog" aria-modal="true">
+          <header class="wallet-sheet__header">
+            <h2 id="wallet-title">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.2-3 4" />
+                <path d="M12 17h.01" />
+              </svg>
+              Connect Wallet
+            </h2>
+            <button type="button" aria-label="Close wallet options" data-close-wallet>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </header>
+
+          <div class="wallet-option-list">
+            <button class="wallet-option" type="button" data-wallet-option>
+              <span class="wallet-brand wallet-brand--connect" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <path d="M6.5 15.2c5.2-5 13.8-5 19 0" />
+                  <path d="M11.2 19.3c2.7-2.6 6.9-2.6 9.6 0" />
+                  <path d="m9.2 17.1 3.3 3.3" />
+                  <path d="m22.8 17.1-3.3 3.3" />
+                </svg>
+              </span>
+              <span>WalletConnect</span>
+              <em>QR CODE</em>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+            <button class="wallet-option" type="button" data-wallet-option>
+              <span class="wallet-brand wallet-brand--fox" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <path d="M5 7.5 13.5 13 11 20.5 5 17Z" />
+                  <path d="M27 7.5 18.5 13 21 20.5 27 17Z" />
+                  <path d="M13.5 13h5l2.5 7.5-5 3.8-5-3.8Z" />
+                  <path d="M5 7.5 10.5 5 16 11.2 21.5 5 27 7.5 18.5 13h-5Z" />
+                </svg>
+              </span>
+              <span>MetaMask</span>
+              <em>INSTALLED</em>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+            <button class="wallet-option" type="button" data-wallet-option>
+              <span class="wallet-brand wallet-brand--binance" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <path d="m16 5 5 5-5 5-5-5Z" />
+                  <path d="m7 14 4 4-4 4-4-4Z" />
+                  <path d="m25 14 4 4-4 4-4-4Z" />
+                  <path d="m16 21 5 5-5 5-5-5Z" />
+                  <path d="m16 14 4 4-4 4-4-4Z" />
+                </svg>
+              </span>
+              <span>Binance Wallet</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+            <button class="wallet-option" type="button" data-wallet-option>
+              <span class="wallet-brand wallet-brand--safepal" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <path d="M9 9h14l-4 5H9Z" />
+                  <path d="M23 23H9l4-5h10Z" />
+                  <path d="m13 14 6 4" />
+                </svg>
+              </span>
+              <span>SafePal</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

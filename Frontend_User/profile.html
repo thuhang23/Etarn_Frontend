@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etarn - My Account</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="earn-body profile-body">
+    <div class="app-shell">
+      <div class="profile-page-content">
+        <header class="site-header" aria-label="Primary">
+          <a class="brand" href="earn.html" aria-label="Etarn home">
+            <img class="brand__mark" src="assets/images/etarn-logo.png" alt="Etarn" />
+          </a>
+          <button class="icon-button icon-button--profile" type="button" aria-label="Open profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0" /><circle cx="12" cy="7" r="4" /></svg>
+          </button>
+        </header>
+
+        <main class="profile-main">
+          <section class="profile-heading" aria-labelledby="profile-title">
+            <h1 id="profile-title">My Account</h1>
+            <p>Manage your account settings</p>
+          </section>
+
+          <section class="profile-card" aria-labelledby="info-title">
+            <div class="profile-avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0" /><circle cx="12" cy="7" r="4" /></svg>
+            </div>
+            <h2 id="info-title">Profile Information</h2>
+
+            <div class="identity-list">
+              <div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+                <span>Email Address</span>
+                <strong>tim.nguyen.thatera+1@gmail.com</strong>
+              </div>
+              <div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0" /><circle cx="12" cy="7" r="4" /></svg>
+                <span>Username</span>
+                <strong data-profile="username">timnguyen</strong>
+              </div>
+            </div>
+
+            <div class="section-divider"><span>Profile Details</span></div>
+
+            <dl class="profile-details">
+              <div><dt>Gender</dt><dd data-profile="gender">Male</dd></div>
+              <div><dt>Age Group</dt><dd data-profile="age">20-29</dd></div>
+              <div><dt>Country</dt><dd data-profile="country">Japan</dd></div>
+              <div><dt>State/Province</dt><dd data-profile="state">Akita Prefecture</dd></div>
+              <div><dt>Has Toilet</dt><dd data-profile="hasToilet">No</dd></div>
+              <div><dt>Cleaning Method</dt><dd data-profile="cleaning">TimTest</dd></div>
+            </dl>
+
+            <div class="profile-actions">
+              <a class="profile-action" href="edit-profile.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9" /><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
+                Edit Profile
+              </a>
+              <button class="profile-action" type="button" data-open-password-modal>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9" /><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
+                Set Password
+              </button>
+              <a class="profile-action" href="overview.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7" /><path d="M5 10v10h14V10" /><path d="M9 20v-6h6v6" /></svg>
+                Overview
+              </a>
+              <button class="profile-action profile-action--danger" type="button" data-open-delete-modal>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18" /><path d="M8 6V4h8v2" /><path d="M19 6l-1 14H6L5 6" /><path d="M10 11v6" /><path d="M14 11v6" /></svg>
+                Delete Account
+              </button>
+            </div>
+          </section>
+
+          <section class="history-card" aria-labelledby="history-title">
+            <h2 id="history-title">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7" /><path d="M3 3v6h6" /><path d="M12 7v5l3 2" /></svg>
+              Earn History &amp; Points
+            </h2>
+
+            <div class="stats-grid">
+              <article><svg viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z" /></svg><strong>200</strong><span>Total Points Earned</span></article>
+              <article><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7" /><path d="M3 3v6h6" /><path d="M12 7v5l3 2" /></svg><strong>13</strong><span>Smart Toilet Uses</span></article>
+              <article><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7" /><path d="M3 3v6h6" /><path d="M12 7v5l3 2" /></svg><strong>3</strong><span>Surveys Completed</span></article>
+              <article><svg viewBox="0 0 24 24"><path d="M20 12v10H4V12" /><path d="M2 7h20v5H2z" /><path d="M12 22V7" /><path d="M12 7H7.5a2.5 2.5 0 1 1 2.25-3.6L12 7Z" /><path d="M12 7h4.5a2.5 2.5 0 1 0-2.25-3.6L12 7Z" /></svg><strong>193</strong><span>Current Balance</span></article>
+            </div>
+
+            <div class="section-divider"><span>Earn History</span></div>
+
+            <div class="history-list">
+              <article><strong>Daily Smart Toilet Reward</strong><span>Jan 08, 2026 10:08:29 PM</span><em>☆ 30</em></article>
+              <article><strong>Daily Toilet Survey</strong><span>Dec 31, 2025 3:02:44 PM</span><em>☆ 10</em></article>
+              <article><strong>Daily Smart Toilet Reward</strong><span>Dec 29, 2025 10:18:50 PM</span><em>☆ 10</em></article>
+              <article><strong>Daily Toilet Survey</strong><span>Dec 29, 2025 4:40:49 PM</span><em>☆ 10</em></article>
+            </div>
+
+            <button class="show-more-button" type="button">⌄ Show More</button>
+          </section>
+        </main>
+
+        <footer class="site-footer">
+          <nav class="footer-links" aria-label="Social links"><a href="#">Telegram</a><a href="#">X (Twitter)</a><a href="#">Website</a></nav>
+          <nav class="footer-links footer-links--legal" aria-label="Legal links"><a href="#">Terms of Service</a><a href="#">Privacy Policy</a></nav>
+          <p>&copy; 2025 Etarn. All rights reserved.</p>
+        </footer>
+      </div>
+
+      <div class="password-modal" hidden data-password-modal>
+        <div class="password-modal__backdrop" data-close-password-modal></div>
+        <section class="password-dialog" role="dialog" aria-modal="true" aria-labelledby="password-title">
+          <button class="password-dialog__close" type="button" aria-label="Close" data-close-password-modal>×</button>
+          <h2 id="password-title">Set Password</h2>
+          <p>Enter your new password below. Make sure to confirm it correctly.</p>
+          <form class="password-form" action="#">
+            <label for="new-password">New Password</label>
+            <input id="new-password" type="password" placeholder="Enter new password" />
+            <label for="confirm-password">Confirm Password</label>
+            <input id="confirm-password" type="password" placeholder="Confirm new password" />
+            <button type="button">Set Password</button>
+            <button type="button" data-close-password-modal>Cancel</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="delete-modal" hidden data-delete-modal>
+        <div class="delete-modal__backdrop" data-close-delete-modal></div>
+        <section class="delete-dialog" role="dialog" aria-modal="true" aria-labelledby="delete-title">
+          <h2 id="delete-title">Are you absolutely sure?</h2>
+          <p>This action cannot be undone.</p>
+          <div class="delete-dialog__actions">
+            <button type="button" data-close-delete-modal>Cancel</button>
+            <button type="button">Delete Account</button>
+          </div>
+        </section>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

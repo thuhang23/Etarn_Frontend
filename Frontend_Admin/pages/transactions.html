@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transactions</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="data-page">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="dashboard.html"><img src="../assets/images/etarn-logo.png" alt="Admin logo"><span><span class="brand-title">Admin Panel</span><span class="brand-subtitle">Management system</span></span></a>
+      <nav class="nav">
+        <a class="nav-link" data-nav="dashboard" href="dashboard.html"><span class="nav-icon">D</span>Dashboard</a>
+        <a class="nav-link" data-nav="advertisements" href="advertisements.html"><span class="nav-icon">A</span>Advertisements</a>
+        <a class="nav-link" data-nav="tablets" href="tablets.html"><span class="nav-icon">T</span>Tablets</a>
+        <a class="nav-link" data-nav="users" href="users.html"><span class="nav-icon">U</span>Users</a>
+        <a class="nav-link" data-nav="transactions" href="transactions.html"><span class="nav-icon">$</span>Transactions</a>
+        <a class="nav-link" data-nav="settings" href="settings.html"><span class="nav-icon">S</span>Settings</a>
+      </nav>
+      <div class="sidebar-footer">Signed in as<br><strong data-user-email>admin@example.com</strong></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><h1 class="page-title">Transactions</h1><p class="page-kicker">Payments, refunds, and pending invoices</p></div><div class="top-actions"><button class="btn btn-outline" data-logout>Log out</button><div class="avatar">A</div></div></header>
+      <section class="content">
+        <div class="stats-grid">
+          <article class="card stat-card"><div class="stat-label">Paid</div><div class="stat-value">18.2M</div><div class="stat-trend">72 completed</div></article>
+          <article class="card stat-card"><div class="stat-label">Pending</div><div class="stat-value">3.1M</div><div class="stat-trend">9 awaiting review</div></article>
+          <article class="card stat-card"><div class="stat-label">Refunded</div><div class="stat-value">1.4M</div><div class="stat-trend">4 refunds</div></article>
+          <article class="card stat-card"><div class="stat-label">Failed</div><div class="stat-value">0.5M</div><div class="stat-trend">2 need action</div></article>
+        </div>
+        <div class="page-toolbar"><div class="toolbar-left"><input class="input search" data-search type="search" placeholder="Search transactions"><select class="select"><option>All status</option><option>Paid</option><option>Pending</option><option>Refunded</option><option>Failed</option></select></div><button class="btn btn-primary" data-open-modal>Record payment</button></div>
+        <section class="card"><div class="table-wrap"><table class="table"><thead><tr><th>ID</th><th>Service</th><th>Customer</th><th>Amount</th><th>Status</th><th>Actions</th></tr></thead><tbody data-table="transactions"></tbody></table></div></section>
+      </section>
+    </main>
+  </div>
+  <div class="modal-backdrop" data-modal><div class="modal"><div class="panel-header"><h2 class="panel-title">Payment</h2><button class="mini-btn" data-close-modal type="button">X</button></div><form><div class="panel-body form-grid"><div class="field"><label>Customer</label><input class="input" required placeholder="Customer name"></div><div class="field"><label>Amount</label><input class="input" required placeholder="1,000,000 VND"></div><div class="field"><label>Status</label><select class="select"><option>Paid</option><option>Pending</option><option>Refunded</option><option>Failed</option></select></div></div><div class="modal-footer"><button class="btn btn-outline" data-close-modal type="button">Cancel</button><button class="btn btn-primary" type="submit">Save</button></div></form></div></div>
+  <script src="../js/script.js"></script>
+</body>
+</html>
